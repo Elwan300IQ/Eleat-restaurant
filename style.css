@@ -1,0 +1,180 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: rgb(217, 255, 0);
+    color: black;
+    line-height: 1.6; 
+}
+
+.header{
+    background-color: green;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+.nav-flex {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           
+    padding: 10px 15px;
+}
+
+.logo img {
+    height: 50px;
+    width: auto; 
+    display: block;
+}
+
+.container nav-flex{
+    background-color: lightgreen;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-left: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: red;
+}
+
+.section{
+    margin-bottom: 60px;
+    scroll-margin-top: 100px;
+}
+
+.section-title{
+    font-size: 26px;
+    margin-bottom: 20px;
+    padding-left: 15px;
+    text-transform: uppercase;
+}
+
+.grid{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card{
+    background-color: white;
+    width: 280px;
+    border-radius: 8px;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+/* Khung chứa ảnh sản phẩm */
+.card-img {
+    width: 100%;
+    height: 200px; /* Bạn có thể chỉnh độ cao tùy ý cho đồng đều */
+    overflow: hidden; /* Cắt bỏ phần ảnh thừa ra ngoài khung */
+    border-radius: 8px 8px 0 0; /* Bo góc phía trên cho khớp với thẻ card */
+}
+
+/* Cấu hình cho chính tấm ảnh */
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Quan trọng: Ảnh sẽ tự lấp đầy khung và tự cắt phần thừa thay vì bị nén */
+    display: block;
+}
+
+.card-info{
+    padding: 15px;
+    text-align: center;
+}
+
+.card-info h3{
+    font-size:18px;
+    margin-bottom: 5px;
+}
+
+.price{
+    font-weight: bold;
+    font-size: 17px;
+    color:#333;
+    margin-bottom: 15px;
+}
+
+.btn{
+    display: inline-block;
+    background-color: grey;
+    border-radius: 20px;
+    padding: 10px 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: rgb(250, 28, 28);
+    color: white;
+}
+
+.feedback-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+.feedback-card{
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px black;
+    border-left: 5px solid red;
+    transition: transform 0.2s;
+}
+
+.feedback-card:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px black;
+}
+
+.user-info{
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.avatar{
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    margin-right: 15px;
+    overflow: hidden;
+    flex-shrink: 0;
+    border:2 px solid red;
+}
+
+.avatar img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.footer {
+    color: black;
+    text-align: center;
+    width: 100%;
+    border-top: 1px solid white;
+    padding: 20px 0;
+    background-color: white;
+    margin-top: 40px;
+}
